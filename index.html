@@ -21,7 +21,7 @@ header{text-align:center}
 .decor{width:38px;height:38px;object-fit:contain}
 .subtitle{font-size:10px;letter-spacing:.32em;color:#c9bfd7;margin:0 0 17px}
 nav{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:7px;margin:0 0 16px}
-nav a{height:48px;display:flex;align-items:center;justify-content:center;padding:4px;border:1px solid #d0c9db;border-radius:7px;background:linear-gradient(145deg,#f4f0fa,#8c849b 45%,#17141d 54%,#bcb3ca);box-shadow:inset 0 1px 3px #fff,0 2px 8px #000;color:#16131d;text-decoration:none;font-size:10px;font-weight:bold;text-align:center;text-shadow:0 1px #fff;overflow:hidden}
+nav a{height:48px;display:flex;align-items:center;justify-content:center;padding:4px;border:1px solid #d0c9db;border-radius:7px;background:linear-gradient(145deg,#f4f0fa,#8c849b 45%,#17141d 54%,#bcb3ca);box-shadow:inset 0 1px 3px #fff,0 2px 8px #000;color:#16131d;text-decoration:none;font-size:10px;font-weight:bold;text-align:center;text-shadow:0 1px #fff;overflow:hidden;transition:filter .2s,transform .2s}
 nav a img{max-width:100%;max-height:100%;object-fit:contain}
 nav a:hover{filter:brightness(1.25);transform:translateY(-1px)}
 .columns{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(270px,1fr);gap:15px;align-items:start}
@@ -51,8 +51,8 @@ nav a:hover{filter:brightness(1.25);transform:translateY(-1px)}
 .music-content img{width:76px;height:76px;object-fit:cover;border:1px solid #a99abf}
 .music-content p{margin:0}
 .music-controls{text-align:center;font-size:20px;letter-spacing:.3em;margin-top:9px}
-.music-controls button{background:none;border:0;color:#eee;font-size:20px;cursor:pointer}
-.music-controls button:hover{color:#d5baff}
+.music-controls a{color:#eee;text-decoration:none}
+.music-controls a:hover{color:#d5baff}
 .bar{height:6px;background:#5c5665;border-radius:9px;margin-top:9px;overflow:hidden}
 .bar span{display:block;width:35%;height:100%;background:linear-gradient(90deg,#fff,#b9a0e7)}
 a.textlink{color:#e3d3ff}
@@ -60,14 +60,14 @@ footer{border:1px solid #9e94aa;margin-top:12px;padding:9px;text-align:center}
 footer p{font-size:9px;letter-spacing:.12em;margin:4px}
 .footer-icons{display:flex;justify-content:center;gap:8px}
 .footer-icons img{width:17px;height:17px;object-fit:contain}
-section{scroll-margin-top:12px}
-@media(max-width:800px){nav{grid-template-columns:repeat(5,1fr)}.columns{grid-template-columns:1fr 1fr}.left-column{grid-column:1/-1}.right-top{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px}.right-top .panel{margin:0}}
+@media(max-width:900px){nav{grid-template-columns:repeat(5,1fr)}.columns{grid-template-columns:1fr 1fr}.left-column{grid-column:1/-1}.right-top{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:12px}.right-top .panel{margin:0}}
 @media(max-width:540px){.page{width:94%}.brandline{gap:5px}.decor{width:24px;height:24px}nav{grid-template-columns:repeat(3,1fr);gap:6px}nav a{height:42px}.columns{display:block}.right-top{display:block}.right-top .panel{margin-bottom:13px}.members{gap:6px}.member figcaption{font-size:9px}.top-banner{max-height:90px}}
 </style>
 </head>
 <body>
 <div class="page">
 <div class="topline"></div>
+
 <header>
   <img class="top-banner" src="banner_top.jpg" alt="HOT GENES — banner">
   <div class="brandline">
@@ -75,16 +75,20 @@ section{scroll-margin-top:12px}
     <img class="logo" src="logo.png" alt="HOT GENES">
     <img class="decor" src="heart.png" alt="">
   </div>
-  <p class="subtitle"> GROUP · HOT GENES · CHAT ONE#1</p>
+  <p class="subtitle">GROUP · HOT GENES · CHAT ONE#1</p>
 </header>
 
+<!-- Cada botão abre um arquivo HTML próprio. Mantenha os nomes dos arquivos iguais aos links. -->
 <nav aria-label="Menu principal">
-  <a href="#home"><img src="btn_home.png" alt="HOME"></a>
-  <a href="#members"><img src="btn_members.png" alt="HG MEMBERS"></a>
-  <a href="#album"><img src="btn_album.png" alt="ÁLBUM"></a>
-  <a href="#mv">♫ &nbsp; M/V</a>
-  <a href="#gallery"><img src="btn_gallery.png" alt="GALLERY"></a>
-  <a href="#project">☆ &nbsp; PROJECT</a>
+  <a href="index.html"><img src="btn_home.png" alt="HOME"></a>
+  <a href="members.html"><img src="btn_members.png" alt="HG MEMBERS"></a>
+  <a href="album.html"><img src="btn_album.png" alt="ÁLBUM"></a>
+  <a href="mv.html">♫ &nbsp; M/V</a>
+  <a href="gallery.html"><img src="btn_gallery.png" alt="GALLERY"></a>
+  <a href="project.html">☆ &nbsp; PROJECT</a>
+  <a href="now-playing.html">♫ &nbsp; NOW PLAYING</a>
+  <a href="credits.html">☆ &nbsp; CREDITS</a>
+  <a href="links.html">♡ &nbsp; LINKS</a>
 </nav>
 
 <div class="columns">
@@ -94,29 +98,32 @@ section{scroll-margin-top:12px}
       <img class="hero" src="main_banner.jpg" alt="HOT GENES">
     </section>
 
-    <section id="members.html" class="panel" style="margin-top:13px">
+    <section class="panel" style="margin-top:13px">
       <h2>HG MEMBERS</h2>
-      <div class="members.html">
-        <figure class="member"><img src="member1.jpg" alt="Alice"><figcaption>ALICE</figcaption></figure>
-        <figure class="member"><img src="member2.jpg" alt="Vitor"><figcaption>VITOR</figcaption></figure>
-        <figure class="member"><img src="member3.jpg" alt="Sthefani"><figcaption>STHEFANI</figcaption></figure>
-        <figure class="member"><img src="member4.jpg" alt="Mariana"><figcaption>MARIANA</figcaption></figure>
+      <div class="members">
+        <figure class="member"><img src="Alice.jpg" alt="Alice"><figcaption>ALICE</figcaption></figure>
+        <figure class="member"><img src="Vitor.jpg" alt="Vitor"><figcaption>VITOR</figcaption></figure>
+        <figure class="member"><img src="Sthefani.jpg" alt="Sthefani"><figcaption>STHEFANI</figcaption></figure>
+        <figure class="member"><img src="Mariana.jpg" alt="Mariana"><figcaption>MARIANA</figcaption></figure>
       </div>
+      <p style="text-align:center;margin-top:12px"><a class="textlink" href="members.html">VIEW ALL MEMBERS »</a></p>
     </section>
 
-    <section id="album" class="panel">
+    <section class="panel">
       <h2>ÁLBUM — CHAT ONE#1</h2>
       <img class="album" src="album_banner.png" alt="HOT GENES — Chat One#1">
       <p>HOT GENES · THE 1ST MINI ALBUM</p>
+      <p><a class="textlink" href="album.html">EXPLORE THE ALBUM »</a></p>
     </section>
 
-    <section id="mv" class="panel">
+    <section class="panel">
       <h2>M/V</h2>
       <p>HOT GENES — “Chat”</p>
       <p><a class="textlink" href="https://youtu.be/DaXmLVEF_BM" target="_blank" rel="noopener">▶ ASSISTIR AO VÍDEO NO YOUTUBE</a></p>
+      <p><a class="textlink" href="mv.html">MORE VIDEOS »</a></p>
     </section>
 
-    <section id="gallery" class="panel">
+    <section class="panel">
       <h2>GALLERY</h2>
       <p>HOT GENES PHOTO ARCHIVE</p>
       <div class="icons">
@@ -124,12 +131,14 @@ section{scroll-margin-top:12px}
         <img src="icon_butterfly.png" alt=""><img src="icon_crown.png" alt="">
         <img src="icon_music.png" alt=""><img src="icon_cat.png" alt="">
       </div>
+      <p style="text-align:center"><a class="textlink" href="gallery.html">OPEN THE GALLERY »</a></p>
     </section>
 
-    <section id="project" class="panel">
+    <section class="panel">
       <h2>PROJECT</h2>
       <p>HOT GENES — memories, music, videos and moments together.</p>
       <img src="swoosh.png" alt="" style="width:100%;max-height:45px;object-fit:contain">
+      <p><a class="textlink" href="project.html">DISCOVER THE PROJECT »</a></p>
     </section>
   </main>
 
@@ -152,7 +161,7 @@ section{scroll-margin-top:12px}
       </section>
     </div>
 
-    <section id="now-playing" class="panel">
+    <section class="panel">
       <div class="musicbox">
         <div class="music-title"><img src="icon_music.png" alt=""> NOW PLAYING</div>
         <div class="music-content">
@@ -160,21 +169,25 @@ section{scroll-margin-top:12px}
           <p><strong>Chat - HOT GENES</strong><br><span style="font-size:10px;color:#c4b8d2">DEBUT MUSIC VIDEO</span></p>
         </div>
         <div class="music-controls">
-          <button type="button" aria-label="Abrir vídeo" onclick="window.open('https://youtu.be/DaXmLVEF_BM','_blank','noopener')">◀</button>
-          <button type="button" aria-label="Abrir vídeo" onclick="window.open('https://youtu.be/DaXmLVEF_BM','_blank','noopener')">Ⅱ</button>
-          <button type="button" aria-label="Abrir vídeo" onclick="window.open('https://youtu.be/DaXmLVEF_BM','_blank','noopener')">▶</button>
+          <a href="https://youtu.be/DaXmLVEF_BM" target="_blank" rel="noopener" aria-label="Abrir vídeo">◀</a>
+          <a href="https://youtu.be/DaXmLVEF_BM" target="_blank" rel="noopener" aria-label="Abrir vídeo">Ⅱ</a>
+          <a href="https://youtu.be/DaXmLVEF_BM" target="_blank" rel="noopener" aria-label="Abrir vídeo">▶</a>
         </div>
         <div class="bar"><span></span></div>
       </div>
+      <p style="text-align:center"><a class="textlink" href="now-playing.html">OPEN NOW PLAYING »</a></p>
     </section>
 
-    <section id="credits" class="panel">
+    <section class="panel">
       <h2>CREDITS</h2>
       <p>HOT GENES · OFFICIAL GROUP WEBSITE</p>
+      <p><a class="textlink" href="credits.html">SEE CREDITS »</a></p>
     </section>
-    <section id="links" class="panel">
+
+    <section class="panel">
       <h2>LINKS</h2>
       <p><a class="textlink" href="https://youtu.be/DaXmLVEF_BM" target="_blank" rel="noopener">HOT GENES — YouTube</a></p>
+      <p><a class="textlink" href="links.html">ALL LINKS »</a></p>
     </section>
   </aside>
 </div>
