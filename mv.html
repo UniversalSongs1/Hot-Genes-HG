@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08080d">
+<title>HOT GENES — M/V</title>
+<style>
+:root{--silver:#e8e7f1;--muted:#bdb8c9;--purple:#bba2e9}
+*{box-sizing:border-box}
+body{margin:0;background:#08080d;color:var(--silver);font-family:Tahoma,Verdana,Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:url("bg_texture.png") center/cover fixed}
+body:after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#05050a9c,#05050ad9),url("bg_stars.png") center/auto repeat;pointer-events:none}
+.page{width:min(1180px,96%);margin:auto;padding:18px 0 24px}
+.topline{height:5px;background:linear-gradient(90deg,#5b5267,#fff,#82778f,#fff,#51465e);box-shadow:0 0 12px #c8b8ff;margin-bottom:12px}
+header{text-align:center}
+.top-banner{display:block;width:100%;max-height:125px;object-fit:contain;margin:0 auto 3px}
+.brandline{display:flex;justify-content:center;align-items:center;gap:12px;min-height:76px}
+.logo{width:min(570px,75%);max-height:100px;object-fit:contain}
+.decor{width:38px;height:38px;object-fit:contain}
+.subtitle{font-size:10px;letter-spacing:.32em;color:#c9bfd7;margin:0 0 17px}
+nav{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:7px;margin:0 0 18px}
+nav a{height:48px;display:flex;align-items:center;justify-content:center;padding:4px;border:1px solid #d0c9db;border-radius:7px;background:linear-gradient(145deg,#f4f0fa,#8c849b 45%,#17141d 54%,#bcb3ca);box-shadow:inset 0 1px 3px #fff,0 2px 8px #000;color:#16131d;text-decoration:none;font-size:10px;font-weight:bold;text-align:center;text-shadow:0 1px #fff;overflow:hidden;transition:filter .2s,transform .2s}
+nav a img{max-width:100%;max-height:100%;object-fit:contain}
+nav a:hover{filter:brightness(1.25);transform:translateY(-1px)}
+.heading{text-align:center;margin:12px 0 0;font-size:clamp(46px,9vw,88px);font-weight:900;letter-spacing:.14em;line-height:1;text-shadow:0 0 5px #fff,0 0 15px #c4a6ff,3px 4px 0 #54465f}
+.subheading{text-align:center;font-size:11px;letter-spacing:.35em;color:#cfc5dd;margin:12px 0 25px}
+.intro{text-align:center;font-size:12px;color:#c9bfd7;line-height:1.7;margin:0 auto 20px;max-width:650px}
+.videos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.video-card{position:relative;display:block;padding:10px;background:linear-gradient(145deg,#24202d,#0d0c12 55%,#211a2b);border:1px solid #aaa0b9;border-radius:7px;box-shadow:inset 0 0 13px #aaa0b922,0 0 12px #000;color:var(--silver);text-decoration:none;transition:transform .2s,filter .2s}
+.video-card:before{content:"";position:absolute;inset:4px;border:1px solid #ffffff24;border-radius:4px;pointer-events:none}
+.video-card:hover{transform:translateY(-4px);filter:brightness(1.12)}
+.thumb-wrap{position:relative;overflow:hidden;border:1px solid #b9abc9;background:#17131d}
+.thumb{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .25s}
+.video-card:hover .thumb{transform:scale(1.025)}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;background:#08080dbb;box-shadow:0 0 18px #c5a9ff88;color:white;font-size:22px;padding-left:3px}
+.video-info{padding:12px 5px 5px}
+.number{font-size:9px;letter-spacing:.2em;color:#c8a9f5}
+.video-title{font-size:14px;font-weight:bold;letter-spacing:.08em;margin-top:5px}
+.video-sub{font-size:10px;color:#bfb5cc;margin-top:5px;letter-spacing:.08em}
+.open-label{font-size:9px;letter-spacing:.15em;color:#e4d5ff;margin-top:12px}
+footer{border:1px solid #9e94aa;margin-top:18px;padding:10px;text-align:center}
+footer p{font-size:9px;letter-spacing:.12em;margin:4px}
+.textlink{color:#e3d3ff}
+@media(max-width:900px){nav{grid-template-columns:repeat(5,1fr)}.videos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.page{width:94%}.brandline{gap:5px}.decor{width:24px;height:24px}nav{grid-template-columns:repeat(3,1fr);gap:6px}nav a{height:42px}.top-banner{max-height:90px}.videos{grid-template-columns:1fr;gap:12px}.thumb{aspect-ratio:16/10}.video-card{padding:9px}}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="topline"></div>
+<header>
+  <img class="top-banner" src="banner_top.jpg" alt="HOT GENES — banner">
+  <div class="brandline">
+    <img class="decor" src="star.png" alt="">
+    <img class="logo" src="logo.png" alt="HOT GENES">
+    <img class="decor" src="heart.png" alt="">
+  </div>
+  <p class="subtitle">GROUP · HOT GENES · CHAT ONE#1</p>
+</header>
+<nav aria-label="Menu principal">
+  <a href="index.html"><img src="btn_home.png" alt="HOME"></a>
+  <a href="members.html"><img src="btn_members.png" alt="HG MEMBERS"></a>
+  <a href="album.html"><img src="btn_album.png" alt="ÁLBUM"></a>
+  <a href="mv.html">♫ &nbsp; M/V</a>
+  <a href="gallery.html"><img src="btn_gallery.png" alt="GALLERY"></a>
+  <a href="project.html">☆ &nbsp; PROJECT</a>
+  <a href="blogs.html">✎ &nbsp; BLOGS</a>
+  <a href="now-playing.html">♫ &nbsp; NOW PLAYING</a>
+  <a href="credits.html">CREDITS</a>
+  <a href="links.html">LINKS</a>
+</nav>
+
+<h1 class="heading">M/V</h1>
+<p class="subheading">HOT GENES · MUSIC VIDEO ARCHIVE</p>
+<p class="intro">Watch the official HOT GENES music videos. Select a video to open it on YouTube.</p>
+
+<main class="videos">
+  <a class="video-card" href="https://youtu.be/DaXmLVEF_BM" target="_blank" rel="noopener noreferrer" aria-label="Assistir CHAT — HOT GENES">
+    <div class="thumb-wrap">
+      <img class="thumb" src="mv1.jpg" alt="CHAT — HOT GENES">
+      <span class="play" aria-hidden="true">▶</span>
+    </div>
+    <div class="video-info">
+      <div class="number">01 · DEBUT MUSIC VIDEO</div>
+      <div class="video-title">CHAT</div>
+      <div class="video-sub">GIRLSET · HOT GENES</div>
+      <div class="open-label">WATCH VIDEO ↗</div>
+    </div>
+  </a>
+
+  <a class="video-card" href="https://youtu.be/KL1BaH-FKNs?si=rYmU3Ct9giIpXbG2" target="_blank" rel="noopener noreferrer" aria-label="Assistir LOVE OPTIONS — HOT GENES">
+    <div class="thumb-wrap">
+      <img class="thumb" src="mv2.jpg" alt="LOVE OPTIONS — HOT GENES">
+      <span class="play" aria-hidden="true">▶</span>
+    </div>
+    <div class="video-info">
+      <div class="number">02 · MUSIC VIDEO</div>
+      <div class="video-title">LOVE OPTIONS</div>
+      <div class="video-sub">HOT GENES</div>
+      <div class="open-label">WATCH VIDEO ↗</div>
+    </div>
+  </a>
+
+  <a class="video-card" href="https://youtu.be/WjBJakYFT50?si=h841Bw8RZQjtfQVV" target="_blank" rel="noopener noreferrer" aria-label="Assistir DEAR MY FAMILY — HOT GENES">
+    <div class="thumb-wrap">
+      <img class="thumb" src="mv3.jpg" alt="DEAR MY FAMILY — HOT GENES">
+      <span class="play" aria-hidden="true">▶</span>
+    </div>
+    <div class="video-info">
+      <div class="number">03 · SPECIAL VIDEO</div>
+      <div class="video-title">DEAR MY FAMILY</div>
+      <div class="video-sub">HOT GENES</div>
+      <div class="open-label">WATCH VIDEO ↗</div>
+    </div>
+  </a>
+</main>
+
+<footer>
+  <p>HOT GENES · MUSIC VIDEO ARCHIVE · CHAT ONE#1</p>
+  <p><a class="textlink" href="index.html">« BACK TO HOME</a></p>
+</footer>
+</div>
+</body>
+</html>
